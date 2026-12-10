@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : THP_3p5_0p6_D8xL12.dra                        )
+(    Software Version : 16.6-2015S108                                 )
+(    Date/Time        : Tue Dec 01 15:55:43 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = D:/EDA/Cadence/CadenceLibrary/02_Footprint
+    Name      = thp_3p5_0p6_d8xl12.psm
+    User      = admin
+    Machine   = LS06020033
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

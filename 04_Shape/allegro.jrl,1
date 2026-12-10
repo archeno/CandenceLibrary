@@ -1,0 +1,406 @@
+\t (00:52:41) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:52:41)     Journal start - Tue Apr 29 09:57:57 2025
+\t (00:52:41)         Host=LS06020033 User=admin Pid=26948 CPUs=12
+\t (00:52:41) CmdLine= D:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:52:41) 
+\d (00:52:41) Design opened: D:/CandenceProject/SHAPE_LIB/shape_ob_1_27X0_63.dra
+\i (00:52:41) generaledit 
+\i (00:52:45) zoom in 1 
+\i (00:52:45) setwindow pcb
+\i (00:52:45) zoom in 0.0518 -0.0842
+\i (00:52:45) trapsize 65
+\i (00:52:45) zoom in 1 
+\i (00:52:45) setwindow pcb
+\i (00:52:45) zoom in 0.0518 -0.0842
+\i (00:52:45) trapsize 32
+\i (00:52:46) zoom out 1 
+\i (00:52:46) setwindow pcb
+\i (00:52:46) zoom out 0.0531 -0.0842
+\i (00:52:46) trapsize 65
+\i (00:52:46) zoom out 1 
+\i (00:52:46) setwindow pcb
+\i (00:52:46) zoom out 0.0687 -0.0880
+\i (00:52:46) trapsize 130
+\i (00:52:50) show element 
+\i (00:52:51) pick grid 0.3264 0.3084
+\t (00:52:51) last pick:  0.3302 0.3048
+\i (00:52:54) setwindow text
+\i (00:52:54) close 
+\i (00:52:56) setwindow pcb
+\i (00:52:56) pick grid 0.5881 -0.1683
+\t (00:52:56) last pick:  0.5842 -0.1778
+\i (00:52:58) setwindow text
+\i (00:52:58) close 
+\i (00:53:02) setwindow form.find
+\i (00:53:02) FORM find all_off  
+\i (00:53:03) FORM find shapes YES 
+\i (00:53:05) setwindow pcb
+\i (00:53:05) show element 
+\i (00:53:08) pick grid 0.5389 -0.2304
+\t (00:53:08) last pick:  0.5334 -0.2286
+\i (00:53:45) pick grid 0.5026 -0.3885
+\t (00:53:45) last pick:  0.5080 -0.3810
+\i (00:53:46) setwindow text
+\i (00:53:46) close 
+\i (00:53:47) setwindow pcb
+\i (00:53:47) save 
+\i (00:53:48) fillin yes 
+\t (00:53:48) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (00:53:48) generaledit 
+\i (00:54:00) prmed 
+\i (00:54:02) setwindow form.prmedit
+\i (00:54:02) FORM prmedit design  
+\i (00:54:08) FORM prmedit done  
+\i (00:54:08) setwindow pcb
+\i (00:54:08) generaledit 
+\i (00:54:09) pick grid 0.8549 -0.0336
+\t (00:54:09) last pick:  0.8636 -0.0254
+\i (00:54:10) save 
+\i (00:54:11) fillin yes 
+\t (00:54:11) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (00:54:11) generaledit 
+\i (00:58:07) zoom out 1 
+\i (00:58:07) setwindow pcb
+\i (00:58:07) zoom out 0.3290 0.1167
+\i (00:58:07) trapsize 259
+\i (00:58:07) zoom out 1 
+\i (00:58:07) setwindow pcb
+\i (00:58:07) zoom out 1.6580 0.3886
+\i (00:58:07) trapsize 259
+\i (00:58:07) zoom out 1 
+\i (00:58:07) setwindow pcb
+\i (00:58:07) zoom out 1.6580 0.3886
+\i (00:58:07) trapsize 259
+\i (00:58:08) zoom in 1 
+\i (00:58:08) setwindow pcb
+\i (00:58:08) zoom in 0.2383 0.1503
+\i (00:58:08) trapsize 130
+\i (00:58:08) zoom in 1 
+\i (00:58:08) setwindow pcb
+\i (00:58:08) zoom in -0.3808 0.1503
+\i (00:58:08) trapsize 65
+\i (00:58:09) zoom out 1 
+\i (00:58:09) setwindow pcb
+\i (00:58:09) zoom out -0.3860 0.1504
+\i (00:58:09) trapsize 130
+\i (00:58:09) zoom out 1 
+\i (00:58:09) setwindow pcb
+\i (00:58:09) zoom out -0.3912 0.1452
+\i (00:58:09) trapsize 259
+\i (00:58:09) zoom out 1 
+\i (00:58:09) setwindow pcb
+\i (00:58:09) zoom out 0.2176 0.1347
+\i (00:58:09) trapsize 259
+\i (00:58:09) zoom in 1 
+\i (00:58:09) setwindow pcb
+\i (00:58:09) zoom in -0.1192 0.0570
+\i (00:58:09) trapsize 130
+\i (00:58:09) zoom in 1 
+\i (00:58:09) setwindow pcb
+\i (00:58:09) zoom in -0.5596 0.0570
+\i (00:58:09) trapsize 65
+\i (00:58:10) zoom out 1 
+\i (00:58:10) setwindow pcb
+\i (00:58:10) zoom out -0.5596 0.0571
+\i (00:58:10) trapsize 130
+\i (00:58:10) zoom out 1 
+\i (00:58:10) setwindow pcb
+\i (00:58:10) zoom out -0.5596 0.0570
+\i (00:58:10) trapsize 259
+\i (00:58:13) prmed 
+\i (00:58:15) setwindow form.prmedit
+\i (00:58:15) FORM prmedit text  
+\i (00:58:16) FORM prmedit shapes  
+\i (00:58:17) FORM prmedit display  
+\i (00:58:30) FORM prmedit design  
+\i (00:58:31) FORM prmedit display  
+\i (00:58:41) FORM prmedit view_grids_button  
+\t (00:58:41) Spacing fields allow simple equations to aid calculations; prefix with =
+\i (00:58:47) setwindow form.grid
+\i (00:58:47) FORM grid all_etch all_etch_x_grids 0.0254 
+\i (00:58:51) FORM grid all_etch all_etch_y_grids 0.0254 
+\i (00:58:51) FORM grid done  
+\i (00:58:55) setwindow pcb
+\i (00:58:55) zoom in 1 
+\i (00:58:55) setwindow pcb
+\i (00:58:55) zoom in 0.0518 -0.0259
+\i (00:58:55) trapsize 130
+\i (00:58:55) zoom in 1 
+\i (00:58:55) setwindow pcb
+\i (00:58:55) zoom in -0.4741 -0.0258
+\i (00:58:55) trapsize 65
+\i (00:58:56) zoom out 1 
+\i (00:58:56) setwindow pcb
+\i (00:58:56) zoom out -0.3575 -0.0271
+\i (00:58:56) trapsize 130
+\i (00:58:56) zoom out 1 
+\i (00:58:56) setwindow pcb
+\i (00:58:56) zoom out -0.2150 -0.0296
+\i (00:58:56) trapsize 259
+\i (00:58:56) zoom in 1 
+\i (00:58:56) setwindow pcb
+\i (00:58:56) zoom in 0.1710 -0.0259
+\i (00:58:56) trapsize 130
+\i (00:58:56) zoom in 1 
+\i (00:58:56) setwindow pcb
+\i (00:58:56) zoom in -0.4145 -0.0258
+\i (00:58:56) trapsize 65
+\i (00:58:57) zoom out 1 
+\i (00:58:57) setwindow pcb
+\i (00:58:57) zoom out -0.3834 -0.0258
+\i (00:58:57) trapsize 130
+\i (00:59:03) setwindow form.prmedit
+\i (00:59:03) FORM prmedit text  
+\i (00:59:03) FORM prmedit design  
+\i (00:59:07) FORM prmedit display  
+\i (00:59:21) FORM prmedit shapes  
+\i (00:59:22) FORM prmedit flow_planning  
+\i (00:59:24) FORM prmedit shapes  
+\i (00:59:25) FORM prmedit text  
+\i (00:59:36) FORM prmedit text_setup_button  
+\i (00:59:43) setwindow form.textblock
+\i (00:59:43) FORM textblock cancel  
+\i (00:59:44) setwindow form.prmedit
+\i (00:59:44) FORM prmedit design  
+\i (01:00:07) FORM prmedit done  
+\i (01:00:07) setwindow pcb
+\i (01:00:07) generaledit 
+\i (01:00:08) zoom out 1 
+\i (01:00:08) setwindow pcb
+\i (01:00:08) zoom out 0.4793 -0.2071
+\i (01:00:08) trapsize 259
+\i (01:00:08) zoom out 1 
+\i (01:00:08) setwindow pcb
+\i (01:00:08) zoom out 1.9585 -0.3886
+\i (01:00:08) trapsize 259
+\i (01:00:08) zoom out 1 
+\i (01:00:08) setwindow pcb
+\i (01:00:08) zoom out 1.9585 -0.3886
+\i (01:00:08) trapsize 259
+\i (01:00:09) zoom in 1 
+\i (01:00:09) setwindow pcb
+\i (01:00:09) zoom in 0.0933 -0.4508
+\i (01:00:09) trapsize 130
+\i (01:00:09) zoom in 1 
+\i (01:00:09) setwindow pcb
+\i (01:00:09) zoom in -0.4534 -0.4508
+\i (01:00:09) trapsize 65
+\i (01:00:10) zoom out 1 
+\i (01:00:10) setwindow pcb
+\i (01:00:10) zoom out -0.2669 -0.4301
+\i (01:00:10) trapsize 130
+\i (01:00:10) zoom in 1 
+\i (01:00:10) setwindow pcb
+\i (01:00:10) zoom in -0.1477 -0.4378
+\i (01:00:10) trapsize 65
+\i (01:00:11) zoom out 1 
+\i (01:00:11) setwindow pcb
+\i (01:00:11) zoom out -0.1476 -0.4378
+\i (01:00:11) trapsize 130
+\i (01:00:13) open 
+\e (01:00:13) Do you want to save the changes you made to D:/CandenceProject/SHAPE_LIB/shape_ob_1_27X0_63.dra?
+\i (01:00:15) fillin yes 
+\t (01:00:15) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (01:00:20) fillin "shape_ob_1_37X0_73.dra"
+\t (01:00:20) Opening existing design...
+\t (01:00:20) Grids are drawn 0.0508, 0.0508 apart for enhanced viewability.
+\i (01:00:20) trapsize 130
+\d (01:00:20) Design opened: D:/CandenceProject/SHAPE_LIB/shape_ob_1_37X0_73.dra
+\i (01:00:20) generaledit 
+\i (01:00:24) prmed 
+\i (01:00:27) setwindow form.prmedit
+\i (01:00:27) FORM prmedit display  
+\i (01:00:34) FORM prmedit view_grids_button  
+\t (01:00:34) Spacing fields allow simple equations to aid calculations; prefix with =
+\i (01:00:46) setwindow form.grid
+\i (01:00:46) FORM grid done  
+\i (01:00:48) setwindow form.prmedit
+\i (01:00:48) FORM prmedit design  
+\i (01:00:58) FORM prmedit text  
+\i (01:00:59) FORM prmedit shapes  
+\i (01:01:00) FORM prmedit flow_planning  
+\i (01:01:02) FORM prmedit route  
+\i (01:01:06) FORM prmedit display  
+\i (01:01:08) FORM prmedit cancel  
+\i (01:01:08) setwindow pcb
+\i (01:01:08) generaledit 
+\i (01:01:09) zoom out 1 
+\i (01:01:09) setwindow pcb
+\i (01:01:09) zoom out 0.4715 -0.2070
+\i (01:01:09) trapsize 259
+\i (01:01:09) zoom out 1 
+\i (01:01:09) setwindow pcb
+\i (01:01:09) zoom out 1.9430 0.2487
+\i (01:01:09) trapsize 259
+\i (01:01:10) zoom in 1 
+\i (01:01:10) setwindow pcb
+\i (01:01:10) zoom in -0.4715 -0.0985
+\i (01:01:10) trapsize 130
+\i (01:01:10) zoom out 1 
+\i (01:01:10) setwindow pcb
+\i (01:01:10) zoom out -0.5155 -0.1321
+\i (01:01:10) trapsize 259
+\i (01:01:11) zoom in 1 
+\i (01:01:11) setwindow pcb
+\i (01:01:11) zoom in -0.3627 -0.3264
+\i (01:01:11) trapsize 130
+\i (01:01:22) pick grid -0.1477 0.3601
+\t (01:01:22) last pick:  -0.1524 0.3556
+\i (01:01:28) open 
+\i (01:01:30) fillin "shape_ob_1_27X0_63.dra"
+\t (01:01:30) Opening existing design...
+\t (01:01:30) Grids are drawn 0.0508, 0.0508 apart for enhanced viewability.
+\i (01:01:30) trapsize 130
+\d (01:01:30) Design opened: D:/CandenceProject/SHAPE_LIB/shape_ob_1_27X0_63.dra
+\i (01:01:30) generaledit 
+\i (01:01:33) zoom out 1 
+\i (01:01:33) setwindow pcb
+\i (01:01:33) zoom out 0.3368 -0.0154
+\i (01:01:33) trapsize 259
+\i (01:01:34) zoom in 1 
+\i (01:01:34) setwindow pcb
+\i (01:01:34) zoom in -0.0881 0.0984
+\i (01:01:34) trapsize 130
+\i (01:01:34) zoom in 1 
+\i (01:01:34) setwindow pcb
+\i (01:01:34) zoom in -0.5440 0.0984
+\i (01:01:34) trapsize 65
+\i (01:01:34) zoom out 1 
+\i (01:01:34) setwindow pcb
+\i (01:01:34) zoom out -0.3717 0.0997
+\i (01:01:34) trapsize 130
+\i (01:02:55) enved 
+\i (01:02:56) generaledit 
+\i (01:03:07) setwindow form.prfedit
+\i (01:03:07) FORM prfedit treelist  My_favorites 
+\i (01:03:20) FORM prfedit treelist  Cursor Display 
+\i (01:03:22) FORM prfedit treelist  Datatips Display 
+\i (01:03:23) FORM prfedit treelist  Element Display 
+\i (01:03:24) FORM prfedit treelist  General Display 
+\i (01:03:24) FORM prfedit treelist  Highlight Display 
+\i (01:03:25) FORM prfedit treelist  Opengl Display 
+\i (01:03:26) FORM prfedit treelist  Roam Display 
+\i (01:03:27) FORM prfedit treelist  Seg_Over_Void Display 
+\i (01:03:27) FORM prfedit treelist  Shape_fill Display 
+\i (01:03:28) FORM prfedit treelist  Visual Display 
+\i (01:03:29) FORM prfedit treelist  Drawing 
+\i (01:03:42) FORM prfedit cancel  
+\i (01:03:49) setwindow pcb
+\i (01:03:49) pick grid 0.3109 0.0894
+\t (01:03:49) last pick:  0.3048 0.1016
+\i (01:03:49) pick grid 0.3187 0.0868
+\t (01:03:49) last pick:  0.3302 0.0762
+\i (01:03:50) pick grid 0.3213 0.1101
+\t (01:03:50) last pick:  0.3302 0.1016
+\i (01:03:51) pick grid 0.3213 0.1101
+\t (01:03:51) last pick:  0.3302 0.1016
+\i (01:03:51) pick grid dbl 0.3213 0.1101
+\t (01:03:51) last pick:  0.3302 0.1016
+\i (01:04:02) trapsize 133
+\i (01:04:11) setwindow form.find
+\i (01:04:11) FORM find figures YES 
+\i (01:04:12) setwindow pcb
+\i (01:04:12) pick grid 0.6293 0.0945
+\t (01:04:12) last pick:  0.6350 0.1016
+\i (01:04:13) pick grid -0.0368 0.0043
+\t (01:04:13) last pick:  -0.0254 0.0000
+\i (01:04:14) pick grid 0.3162 0.1396
+\t (01:04:14) last pick:  0.3048 0.1270
+\i (01:04:14) pick grid 0.3082 0.1237
+\t (01:04:14) last pick:  0.3048 0.1270
+\i (01:04:15) pick grid 0.3082 0.1237
+\t (01:04:15) last pick:  0.3048 0.1270
+\i (01:04:21) setwindow form.find
+\i (01:04:21) FORM find symbols YES 
+\i (01:04:23) setwindow pcb
+\i (01:04:23) pick grid 0.3109 0.0866
+\t (01:04:23) last pick:  0.3048 0.0762
+\i (01:04:23) pick grid 0.3400 0.0733
+\t (01:04:23) last pick:  0.3302 0.0762
+\i (01:04:24) pick grid 0.3241 0.0786
+\t (01:04:24) last pick:  0.3302 0.0762
+\i (01:04:24) drag_start grid 0.2339 0.1927
+\i (01:04:24) drag_stop 0.3666 0.0813
+\i (01:04:25) pick grid 0.3162 0.1237
+\t (01:04:25) last pick:  0.3048 0.1270
+\i (01:04:40) show element 
+\i (01:04:42) pick grid 0.2764 0.1901
+\t (01:04:42) last pick:  0.2794 0.1778
+\i (01:04:47) setwindow text
+\i (01:04:47) close 
+\i (01:04:50) setwindow pcb
+\i (01:04:50) show element 
+\i (01:04:51) setwindow text
+\i (01:04:51) close 
+\i (01:04:51) setwindow pcb
+\i (01:04:51) pick grid 1.0777 0.5085
+\t (01:04:51) last pick:  1.0668 0.5080
+\i (01:04:52) show element 
+\i (01:04:52) pick grid 0.3082 0.3148
+\t (01:04:52) last pick:  0.3048 0.3048
+\i (01:04:53) setwindow text
+\i (01:04:53) close 
+\i (01:04:58) setwindow pcb
+\i (01:04:58) pick grid 0.8761 0.3360
+\t (01:04:58) last pick:  0.8636 0.3302
+\i (01:05:00) show measure 
+\i (01:05:01) pick grid 0.5178 0.2537
+\t (01:05:01) last pick:  0.5080 0.2540
+\i (01:05:12) setwindow text
+\i (01:05:12) close 
+\i (01:05:13) setwindow pcb
+\i (01:05:13) pick grid 0.7911 0.3997
+\t (01:05:13) last pick:  0.7874 0.4064
+\i (01:05:15) setwindow text
+\i (01:05:15) close 
+\i (01:05:16) setwindow pcb
+\i (01:05:16) save 
+\i (01:05:17) fillin yes 
+\t (01:05:18) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (01:05:18) generaledit 
+\i (01:05:23) save 
+\i (01:05:24) fillin yes 
+\t (01:05:24) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (01:05:24) generaledit 
+\i (01:06:24) pick grid 1.1122 -0.0700
+\t (01:06:24) last pick:  1.1176 -0.0762
+\i (01:06:24) zoom out 1 
+\i (01:06:24) setwindow pcb
+\i (01:06:24) zoom out 0.5868 0.2219
+\i (01:06:24) trapsize 259
+\i (01:06:24) zoom out 1 
+\i (01:06:24) setwindow pcb
+\i (01:06:24) zoom out 2.0984 0.3161
+\i (01:06:24) trapsize 259
+\i (01:06:24) zoom out 1 
+\i (01:06:24) setwindow pcb
+\i (01:06:24) zoom out 2.0933 0.3109
+\i (01:06:24) trapsize 259
+\i (01:06:25) zoom in 1 
+\i (01:06:25) setwindow pcb
+\i (01:06:25) zoom in 0.2228 0.9119
+\i (01:06:25) trapsize 130
+\i (01:06:25) zoom in 1 
+\i (01:06:25) setwindow pcb
+\i (01:06:25) zoom in -0.3938 0.9146
+\i (01:06:25) trapsize 65
+\i (01:06:25) zoom out 1 
+\i (01:06:25) setwindow pcb
+\i (01:06:25) zoom out -0.4158 0.9392
+\i (01:06:25) trapsize 130
+\i (01:06:25) zoom out 1 
+\i (01:06:25) setwindow pcb
+\i (01:06:25) zoom out -0.4456 0.9495
+\i (01:06:25) trapsize 259
+\i (01:06:25) zoom out 1 
+\i (01:06:25) setwindow pcb
+\i (01:06:25) zoom out 0.0674 1.0570
+\i (01:06:25) trapsize 259
+\i (01:06:26) open 
+\i (01:06:31) fillin "D:\CandenceProject\PACKAGE_LIB\SOP-8-CH340N.dra"
+\i (01:06:31) cd "D:\CandenceProject\PACKAGE_LIB"
+\t (01:06:31) Opening existing design...
+\t (01:06:31) Grids are drawn 0.4064, 0.4064 apart for enhanced viewability.
+\t (01:06:31) Grids are drawn 0.2032, 0.2032 apart for enhanced viewability.
+\i (01:06:31) trapsize 1382
+\t (01:06:31)     Journal end - Tue Apr 29 10:11:47 2025

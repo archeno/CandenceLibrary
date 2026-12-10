@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : DIP8_2p54_12p7x10p2.dra                       )
+(    Software Version : 16.6-2015S108                                 )
+(    Date/Time        : Mon Dec 07 14:05:49 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = D:/EDA/Cadence/CadenceLibrary/02_Footprint
+    Name      = dip8_2p54_12p7x10p2.psm
+    User      = admin
+    Machine   = LS06020033
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

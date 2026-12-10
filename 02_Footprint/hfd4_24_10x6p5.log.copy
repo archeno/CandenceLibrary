@@ -1,0 +1,28 @@
+<HTML><HEAD><STYLE TYPE="text/css">.errorMessage { color:darkred; font-weight:bold; font-style:italic; text-decoration:underline; }</STYLE></HEAD><BODY><PRE>
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : HFD4_24_10X6p5.dra                            )
+(    Software Version : 16.6-2015S108                                 )
+(    Date/Time        : Tue Nov 17 21:58:38 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = D:/EDA/Cadence/CadenceLibrary/02_Footprint
+    Name      = hfd4_24_10x6p5.psm
+    User      = admin
+    Machine   = LS06020033
+
+
+Create symbol started.
+ 
+ <b><i><font color="darkred">ERROR(SPMHCS-1)</i></b></font>: Symbol is missing a refdes. 
+ <b><i><font color="darkred">ERROR(SPMHCS-1)</i></b></font>: Symbol is missing a refdes. 
+
+<b><i><font color="darkred">ERROR(SPMHA1-291)</i></b></font>: Create symbol has been aborted.
+
+</PRE>
+</BODY></HTML>

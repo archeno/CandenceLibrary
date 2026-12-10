@@ -1,0 +1,10 @@
+\t (00:00:00) pad_designer 16.6-2015 S069 (v16-6-112FN) Windows 32
+\t (00:00:00)     Journal start - Tue Dec 01 23:15:38 2026
+\t (00:00:00)         Host=LS06020033 User=admin Pid=27056 CPUs=12
+\t (00:00:00) CmdLine= D:\Cadence\SPB_16.6\tools\pcb\bin\pad_designer.exe
+\t (00:00:00) 
+\i (00:00:07) setwindow form.padedit
+\i (00:00:07) pse_new 
+\i (00:01:27) fillin "menu_cancel"
+\i (00:01:27) pse_exit
+\t (00:01:27)     Journal end - Tue Dec 01 23:17:06 2026

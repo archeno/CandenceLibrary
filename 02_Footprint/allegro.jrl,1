@@ -1,0 +1,209 @@
+\t (00:01:17) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:01:17)     Journal start - Mon Dec 07 13:54:42 2026
+\t (00:01:17)         Host=LS06020033 User=admin Pid=2036 CPUs=12
+\t (00:01:17) CmdLine= D:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:01:17) 
+\d (00:01:17) Design opened: D:/EDA/Cadence/CadenceLibrary/02_Footprint/DIP8_2p54_12p7x10p2.dra
+\i (00:01:19) show element 
+\i (00:01:21) setwindow form.find
+\i (00:01:21) FORM find all_off  
+\i (00:01:22) FORM find pins YES 
+\i (00:01:23) setwindow pcb
+\i (00:01:23) pick grid -3.886 -3.886
+\t (00:01:23) last pick:  -3.937 -3.937
+\i (00:01:30) pick grid -1.536 -3.735
+\t (00:01:30) last pick:  -1.524 -3.683
+\i (00:01:32) pick grid 1.867 -3.554
+\t (00:01:32) last pick:  1.905 -3.556
+\i (00:01:33) pick grid 1.596 -3.795
+\t (00:01:33) last pick:  1.651 -3.810
+\i (00:01:34) pick grid 4.157 -3.946
+\t (00:01:34) last pick:  4.191 -3.937
+\i (00:01:35) pick grid -1.175 -3.916
+\t (00:01:35) last pick:  -1.143 -3.937
+\i (00:01:36) pick grid 1.265 -3.765
+\t (00:01:36) last pick:  1.270 -3.810
+\i (00:01:36) pick grid 4.518 -3.886
+\t (00:01:36) last pick:  4.572 -3.937
+\i (00:01:40) pick grid 1.295 -3.946
+\t (00:01:40) last pick:  1.270 -3.937
+\i (00:01:40) pick grid -0.633 -3.886
+\t (00:01:40) last pick:  -0.635 -3.937
+\i (00:01:43) pick grid -3.554 -3.976
+\t (00:01:43) last pick:  -3.556 -3.937
+\i (00:01:44) pick grid -0.964 -3.554
+\t (00:01:44) last pick:  -1.016 -3.556
+\i (00:01:44) pick grid 2.380 -3.705
+\t (00:01:44) last pick:  2.413 -3.683
+\i (00:01:46) pick grid 4.066 -4.127
+\t (00:01:46) last pick:  4.064 -4.064
+\i (00:03:20) pick grid -0.904 -3.856
+\t (00:03:20) last pick:  -0.889 -3.810
+\i (00:03:21) pick grid 1.416 -3.826
+\t (00:03:21) last pick:  1.397 -3.810
+\i (00:03:22) pick grid 4.880 -4.066
+\t (00:03:22) last pick:  4.826 -4.064
+\i (00:03:22) pick grid 3.855 -3.916
+\t (00:03:22) last pick:  3.810 -3.937
+\i (00:03:23) pick grid 1.506 -3.795
+\t (00:03:23) last pick:  1.524 -3.810
+\i (00:03:23) pick grid 4.127 -3.976
+\t (00:03:23) last pick:  4.064 -3.937
+\i (00:03:24) pick grid 1.114 -3.886
+\t (00:03:24) last pick:  1.143 -3.937
+\i (00:03:30) pick grid -0.994 -3.946
+\t (00:03:30) last pick:  -1.016 -3.937
+\i (00:03:31) pick grid -3.434 -3.735
+\t (00:03:31) last pick:  -3.429 -3.683
+\i (00:03:33) pick grid 0.512 -4.006
+\t (00:03:33) last pick:  0.508 -4.064
+\i (00:03:33) pick grid 3.614 -4.036
+\t (00:03:33) last pick:  3.556 -4.064
+\i (00:03:34) pick grid 5.000 -4.247
+\t (00:03:34) last pick:  4.953 -4.191
+\i (00:03:34) pick grid 4.398 -3.795
+\t (00:03:34) last pick:  4.445 -3.810
+\i (00:05:26) pick grid 14.127 5.331
+\t (00:05:26) last pick:  14.097 5.334
+\i (00:05:27) setwindow text
+\i (00:05:27) close 
+\i (00:05:35) setwindow pcb
+\i (00:05:35) pick grid 18.645 -2.048
+\t (00:05:35) last pick:  18.669 -2.032
+\i (00:08:25) open 
+\e (00:08:25) Do you want to save the changes you made to DIP8_2p54_12p7x10p2.dra?
+\i (00:08:27) fillin no 
+\i (00:09:04) fillin "SOP-8.dra"
+\t (00:09:04) Opening existing design...
+\t (00:09:04) Grids are drawn 0.0508, 0.0508 apart for enhanced viewability.
+\i (00:09:04) trapsize 553
+\d (00:09:04) Design opened: D:/EDA/Cadence/CadenceLibrary/02_Footprint/SOP-8.dra
+\i (00:09:06) zoom out 1 
+\i (00:09:06) setwindow pcb
+\i (00:09:06) zoom out 4.6268 -1.4211
+\t (00:09:06) Grids are drawn 0.1016, 0.1016 apart for enhanced viewability.
+\i (00:09:06) trapsize 1039
+\i (00:09:07) zoom out 1 
+\i (00:09:07) setwindow pcb
+\i (00:09:07) zoom out 13.2571 -2.7221
+\i (00:09:07) trapsize 1039
+\i (00:09:07) zoom in 1 
+\i (00:09:07) setwindow pcb
+\i (00:09:07) zoom in -0.7896 0.3740
+\t (00:09:07) Grids are drawn 0.0508, 0.0508 apart for enhanced viewability.
+\i (00:09:07) trapsize 519
+\i (00:09:08) zoom out 1 
+\i (00:09:08) setwindow pcb
+\i (00:09:08) zoom out -2.1922 0.3844
+\t (00:09:08) Grids are drawn 0.1016, 0.1016 apart for enhanced viewability.
+\i (00:09:08) trapsize 1039
+\i (00:09:09) zoom in 1 
+\i (00:09:09) setwindow pcb
+\i (00:09:09) zoom in -1.8078 0.3740
+\t (00:09:09) Grids are drawn 0.0508, 0.0508 apart for enhanced viewability.
+\i (00:09:09) trapsize 519
+\i (00:09:12) zoom out 1 
+\i (00:09:12) setwindow pcb
+\i (00:09:12) zoom out -2.5455 0.6753
+\t (00:09:12) Grids are drawn 0.1016, 0.1016 apart for enhanced viewability.
+\i (00:09:12) trapsize 1039
+\i (00:09:17) open 
+\i (00:09:24) fillin "DIP8_2p54_12p7x10p2.dra"
+\t (00:09:24) Opening existing design...
+\t (00:09:24) Grids are drawn 0.508, 0.508 apart for enhanced viewability.
+\i (00:09:24) trapsize 151
+\d (00:09:24) Design opened: D:/EDA/Cadence/CadenceLibrary/02_Footprint/DIP8_2p54_12p7x10p2.dra
+\i (00:09:32) zoom in 1 
+\i (00:09:32) setwindow pcb
+\i (00:09:32) zoom in -17.530 5.723
+\i (00:09:32) trapsize 75
+\i (00:09:32) zoom in 1 
+\i (00:09:32) setwindow pcb
+\i (00:09:32) zoom in -17.515 5.964
+\i (00:09:32) trapsize 38
+\i (00:09:32) zoom out 1 
+\i (00:09:32) setwindow pcb
+\i (00:09:32) zoom out -17.477 6.115
+\i (00:09:32) trapsize 75
+\i (00:09:32) zoom out 1 
+\i (00:09:32) setwindow pcb
+\i (00:09:32) zoom out -17.478 6.115
+\i (00:09:32) trapsize 151
+\i (00:09:37) replace padstack 
+\i (00:09:39) pick grid -3.645 3.524
+\t (00:09:39) last pick:  -3.683 3.556
+\i (00:09:45) setwindow form.mini
+\i (00:09:45) FORM mini newname_browse  
+\i (00:10:13) fillin "Thp_C1_60C1_00"
+\w (00:10:13) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:10:20) FORM mini replace  
+\i (00:11:29) setwindow pcb
+\i (00:11:29) pick grid -3.645 -3.946
+\t (00:11:29) last pick:  -3.683 -3.937
+\i (00:11:30) setwindow form.mini
+\i (00:11:30) FORM mini newname_browse  
+\t (00:11:46) No valid name selected.
+\i (00:11:49) fillin "Thp_S1_60_1_00"
+\w (00:11:49) WARNING(SPMHUT-48): Scaled value has been rounded off.
+\i (00:11:51) FORM mini replace  
+\i (00:11:54) setwindow pcb
+\i (00:11:54) save 
+\t (00:11:54) Performing DRC...
+\t (00:11:54) No DRC errors detected.
+\t (00:11:56) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:11:56) save 
+\t (00:11:56) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:11:57) save 
+\t (00:11:57) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:04) save 
+\t (00:12:04) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:04) save 
+\t (00:12:05) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:05) save 
+\t (00:12:05) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:05) save 
+\t (00:12:06) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:06) save 
+\t (00:12:06) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:06) save 
+\t (00:12:06) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:06) save 
+\t (00:12:07) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:08) save 
+\t (00:12:09) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:09) save 
+\t (00:12:09) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:17) save 
+\t (00:12:17) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:18) save 
+\t (00:12:18) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:18) save 
+\t (00:12:19) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:19) save 
+\t (00:12:20) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:21) save 
+\t (00:12:21) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:24) save 
+\t (00:12:24) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:27) show element 
+\i (00:12:28) pick grid -3.494 3.674
+\t (00:12:28) last pick:  -3.556 3.683
+\i (00:12:36) setwindow text
+\i (00:12:36) close 
+\i (00:12:37) setwindow pcb
+\i (00:12:37) save 
+\t (00:12:38) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\i (00:12:38) save 
+\t (00:12:38) Symbol 'dip8_2p54_12p7x10p2.psm' created.
+\e (02:34:43) Command not found: xhilite
+\i (02:34:43) xname_flush 
+\e (02:34:43) No command active
+\i (02:34:43) done 
+\e (02:34:43) No command active
+\e (02:34:45) Command not found: xdehilite
+\i (02:34:45) xname_flush 
+\e (02:34:45) No command active
+\i (02:34:45) done 
+\e (02:34:45) No command active
+\i (05:44:55) exit 
+\t (05:44:56)     Journal end - Mon Dec 07 19:38:21 2026

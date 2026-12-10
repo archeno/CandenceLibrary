@@ -1,0 +1,20 @@
+\t (00:00:01) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (00:00:01)     Journal start - Tue Dec 08 10:20:54 2026
+\t (00:00:01)         Host=LS06020033 User=admin Pid=14364 CPUs=12
+\t (00:00:01) CmdLine= D:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (00:00:01) 
+\t (00:00:03) Opening existing design...
+\d (00:00:03) Design opened: D:/EDA/Cadence/CadenceLibrary/02_Footprint/DIP8_2p54_12p7x10p2.dra
+\i (00:00:03) trapsize 128
+\i (00:00:03) trapsize 126
+\i (00:00:03) trapsize 129
+\i (00:00:04) trapsize 151
+\i (00:00:04) trapsize 151
+\i (00:00:13) opencd D:/EDA/Cadence/CadenceProject/control_Interface_A/PCB/ControlInterface_A.brd 
+\t (00:00:14) Opening existing design...
+\i (00:00:14) trapsize 1358
+\i (00:00:14) trapsize 1321
+\i (00:00:14) trapsize 1358
+\i (00:00:15) trapsize 1349
+\i (00:00:15) trapsize 1615
+\t (00:00:15)     Journal end - Tue Dec 08 10:21:08 2026

@@ -1,0 +1,298 @@
+\t (01:14:44) allegro 16.6-2015 S115 (v16-6-112JF) Windows 32
+\t (01:14:44)     Journal start - Tue Apr 29 10:20:00 2025
+\t (01:14:44)         Host=LS06020033 User=admin Pid=26948 CPUs=12
+\t (01:14:44) CmdLine= D:\Cadence\SPB_16.6\tools\pcb\bin\allegro.exe
+\t (01:14:44) 
+\d (01:14:44) Design opened: D:/CandenceProject/SHAPE_LIB/shape_ob_1_27X0_63.dra
+\i (01:14:44) generaledit 
+\i (01:14:45) zoom out 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom out 0.3958 0.1237
+\i (01:14:45) trapsize 259
+\i (01:14:45) zoom out 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom out 1.7513 0.1036
+\i (01:14:45) trapsize 259
+\i (01:14:45) zoom out 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom out 1.7824 0.0674
+\i (01:14:45) trapsize 259
+\i (01:14:45) zoom in 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom in -0.0829 -0.2953
+\i (01:14:45) trapsize 130
+\i (01:14:45) zoom in 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom in -0.5414 -0.2953
+\i (01:14:45) trapsize 65
+\i (01:14:45) zoom in 1 
+\i (01:14:45) setwindow pcb
+\i (01:14:45) zoom in -0.5414 -0.2952
+\i (01:14:45) trapsize 32
+\i (01:14:46) zoom out 1 
+\i (01:14:46) setwindow pcb
+\i (01:14:46) zoom out -0.3581 -0.2719
+\i (01:14:46) trapsize 65
+\i (01:14:46) zoom out 1 
+\i (01:14:46) setwindow pcb
+\i (01:14:46) zoom out -0.3542 -0.2732
+\i (01:14:46) trapsize 130
+\i (01:14:48) pick grid 0.3187 -0.1126
+\t (01:14:48) last pick:  0.3302 -0.1016
+\i (01:15:00) zoom out 1 
+\i (01:15:00) setwindow pcb
+\i (01:15:00) zoom out 0.7125 -0.1385
+\i (01:15:00) trapsize 259
+\i (01:15:00) zoom out 1 
+\i (01:15:00) setwindow pcb
+\i (01:15:00) zoom out 2.4300 0.1451
+\i (01:15:00) trapsize 259
+\i (01:15:00) zoom out 1 
+\i (01:15:00) setwindow pcb
+\i (01:15:00) zoom out 2.4041 0.1399
+\i (01:15:00) trapsize 259
+\i (01:15:00) zoom out 1 
+\i (01:15:00) setwindow pcb
+\i (01:15:00) zoom out 0.1813 0.0104
+\i (01:15:00) trapsize 259
+\i (01:15:00) zoom out 1 
+\i (01:15:00) setwindow pcb
+\i (01:15:00) zoom out 0.1762 -0.0674
+\i (01:15:00) trapsize 259
+\i (01:15:04) new 
+\i (01:15:07) newdrawfillin "menu_cancel"
+\i (01:15:07) generaledit 
+\i (01:15:10) pick grid 0.3005 0.1554
+\t (01:15:10) last pick:  0.3048 0.1524
+\i (01:15:11) drag_start grid 0.3161 0.1295
+\i (01:15:11) drag_stop 0.1399 0.1192
+\i (01:15:14) prmed 
+\i (01:15:29) setwindow form.prmedit
+\i (01:15:29) FORM prmedit design  
+\i (01:15:43) FORM prmedit text  
+\i (01:15:43) FORM prmedit shapes  
+\i (01:15:44) FORM prmedit flow_planning  
+\i (01:15:46) setwindow pcb
+\i (01:15:46) pick grid 0.0518 1.7513
+\t (01:15:46) last pick:  0.0508 1.7526
+\i (01:15:47) setwindow form.prmedit
+\i (01:15:47) FORM prmedit cancel  
+\i (01:15:47) setwindow pcb
+\i (01:15:47) generaledit 
+\i (01:15:53) new 
+\i (01:16:23) newdrawfillin "shape_ob_1_27X0_63S.dra" "Shape Symbol"
+\t (01:16:23) Starting new design...
+\i (01:16:23) trapsize 259
+\i (01:16:23) trapsize 259
+\i (01:16:23) generaledit 
+\i (01:16:24) zoom out 1 
+\i (01:16:24) setwindow pcb
+\i (01:16:24) zoom out 0.2073 0.2228
+\i (01:16:24) trapsize 259
+\i (01:16:24) zoom out 1 
+\i (01:16:24) setwindow pcb
+\i (01:16:24) zoom out 0.2124 0.1606
+\i (01:16:24) trapsize 259
+\i (01:16:24) zoom out 1 
+\i (01:16:24) setwindow pcb
+\i (01:16:24) zoom out 0.2021 0.1192
+\i (01:16:24) trapsize 259
+\i (01:16:24) zoom in 1 
+\i (01:16:24) setwindow pcb
+\i (01:16:24) zoom in -0.0674 0.0104
+\i (01:16:24) trapsize 130
+\i (01:16:24) zoom in 1 
+\i (01:16:24) setwindow pcb
+\i (01:16:24) zoom in -0.5337 0.0104
+\i (01:16:24) trapsize 65
+\i (01:16:25) zoom out 1 
+\i (01:16:25) setwindow pcb
+\i (01:16:25) zoom out -0.4598 0.0531
+\i (01:16:25) trapsize 130
+\i (01:16:25) zoom out 1 
+\i (01:16:25) setwindow pcb
+\i (01:16:25) zoom out -0.3653 0.0635
+\i (01:16:25) trapsize 259
+\i (01:16:29) prmed 
+\i (01:16:31) setwindow form.prmedit
+\i (01:16:31) FORM prmedit design  
+\i (01:16:31) FORM prmedit display  
+\i (01:16:34) FORM prmedit design  
+\i (01:16:37) FORM prmedit display  
+\i (01:16:44) FORM prmedit design  
+\e (01:17:04) Must be a real number.
+\i (01:17:08) FORM prmedit shapes  
+\i (01:17:09) FORM prmedit text  
+\i (01:17:09) FORM prmedit design  
+\i (01:17:11) FORM prmedit display  
+\i (01:17:13) FORM prmedit display_grid YES 
+\i (01:17:16) FORM prmedit design  
+\i (01:17:24) FORM prmedit display  
+\i (01:17:25) FORM prmedit view_grids_button  
+\t (01:17:25) Spacing fields allow simple equations to aid calculations; prefix with =
+\i (01:17:42) setwindow form.grid
+\i (01:17:42) FORM grid non_etch non_etch_x_grids 0.0254 
+\i (01:17:45) FORM grid non_etch non_etch_y_grids 0.0254 
+\i (01:17:47) FORM grid top subclass_x_grids 0.0254 
+\i (01:17:49) FORM grid top subclass_y_grids 0.0254 
+\i (01:17:50) FORM grid bottom subclass_x_grids 0.0254 
+\i (01:17:52) FORM grid bottom subclass_y_grids 0.0254 
+\i (01:17:52) FORM grid done  
+\i (01:17:53) setwindow pcb
+\i (01:17:53) zoom out 1 
+\i (01:17:53) setwindow pcb
+\i (01:17:53) zoom out -0.0207 0.0259
+\i (01:17:53) trapsize 259
+\i (01:17:54) zoom in 1 
+\i (01:17:54) setwindow pcb
+\i (01:17:54) zoom in -0.0259 0.0104
+\i (01:17:54) trapsize 130
+\i (01:17:54) zoom out 1 
+\i (01:17:54) setwindow pcb
+\i (01:17:54) zoom out -0.4585 0.0000
+\i (01:17:54) trapsize 259
+\i (01:17:54) zoom out 1 
+\i (01:17:54) setwindow pcb
+\i (01:17:54) zoom out 0.1140 -0.0311
+\i (01:17:54) trapsize 259
+\i (01:17:55) zoom in 1 
+\i (01:17:55) setwindow pcb
+\i (01:17:55) zoom in 0.0570 -0.0518
+\i (01:17:55) trapsize 130
+\i (01:17:55) zoom in 1 
+\i (01:17:55) setwindow pcb
+\i (01:17:55) zoom in -0.4715 -0.0518
+\i (01:17:55) trapsize 65
+\i (01:17:55) zoom out 1 
+\i (01:17:55) setwindow pcb
+\i (01:17:55) zoom out -0.4572 -0.0543
+\i (01:17:55) trapsize 130
+\i (01:17:55) zoom out 1 
+\i (01:17:55) setwindow pcb
+\i (01:17:55) zoom out -0.3912 -0.0596
+\i (01:17:55) trapsize 259
+\i (01:17:55) zoom out 1 
+\i (01:17:55) setwindow pcb
+\i (01:17:55) zoom out 0.3109 -0.0829
+\i (01:17:55) trapsize 259
+\i (01:17:57) zoom in 1 
+\i (01:17:57) setwindow pcb
+\i (01:17:57) zoom in 0.0207 0.0207
+\i (01:17:57) trapsize 130
+\i (01:17:58) zoom out 1 
+\i (01:17:58) setwindow pcb
+\i (01:17:58) zoom out -0.2772 0.0000
+\i (01:17:58) trapsize 259
+\i (01:17:58) zoom in 1 
+\i (01:17:58) setwindow pcb
+\i (01:17:58) zoom in 0.3005 -0.0622
+\i (01:17:58) trapsize 130
+\i (01:18:02) zoom out 1 
+\i (01:18:02) setwindow pcb
+\i (01:18:02) zoom out 0.0389 -0.0985
+\i (01:18:02) trapsize 259
+\i (01:18:02) zoom out 1 
+\i (01:18:02) setwindow pcb
+\i (01:18:02) zoom out 1.0777 -0.1347
+\i (01:18:02) trapsize 259
+\i (01:18:03) zoom out 1 
+\i (01:18:03) setwindow pcb
+\i (01:18:03) zoom out 0.4974 -0.0725
+\i (01:18:03) trapsize 259
+\i (01:18:03) zoom out 1 
+\i (01:18:03) setwindow pcb
+\i (01:18:03) zoom out 0.4974 -0.0725
+\i (01:18:03) trapsize 259
+\i (01:18:09) zoom out 1 
+\i (01:18:09) setwindow pcb
+\i (01:18:09) zoom out 0.0259 0.4922
+\i (01:18:09) trapsize 259
+\i (01:18:10) zoom out 1 
+\i (01:18:10) setwindow pcb
+\i (01:18:10) zoom out 0.1192 0.3420
+\i (01:18:10) trapsize 259
+\i (01:18:45) shape add circle 
+\i (01:20:19) pick -0.32 0 
+\t (01:20:19) last pick:  -0.3200 0.0000
+\i (01:20:40) ipick 0.315 
+\t (01:20:40) last pick:  -0.0050 0.0000
+\i (01:20:53) shape add circle 
+\i (01:21:27) pick 0.32 0 
+\t (01:21:27) last pick:  0.3200 0.0000
+\i (01:21:39) ipick 0.315 
+\t (01:21:39) last pick:  0.6350 0.0000
+\i (01:21:45) shape add rect 
+\i (01:22:04) pick -0.32 0.315 
+\t (01:22:04) last pick:  -0.3200 0.3150
+\i (01:22:13) pick 0.32 -0.315 
+\t (01:22:13) last pick:  0.3200 -0.3150
+\i (01:22:15) Esc 
+\i (01:22:15) generaledit 
+\i (01:22:15) prepopup 0.9845 0.8238
+\i (01:22:17) pick grid 0.6218 1.0311
+\t (01:22:17) last pick:  0.6096 1.0414
+\i (01:22:17) prepopup 0.6373 1.0466
+\i (01:22:18) pick grid 0.3109 1.0518
+\t (01:22:18) last pick:  0.3048 1.0414
+\i (01:22:26) shape merge shapes 
+\t (01:22:26) Pick primary shape to merge to
+\i (01:22:31) pick grid 0.4922 -0.1088
+\t (01:22:31) last pick:  0.4826 -0.1016
+\t (01:22:31) Pick shapes to be merged
+\i (01:22:32) pick grid 0.1865 -0.1244
+\t (01:22:32) last pick:  0.1778 -0.1270
+\t (01:22:32) DRC errors detected.
+\i (01:22:34) pick grid -0.4922 -0.0207
+\t (01:22:34) last pick:  -0.4826 -0.0254
+\i (01:22:36) zoom out 1 
+\i (01:22:36) setwindow pcb
+\i (01:22:36) zoom out 0.6062 0.5855
+\i (01:22:36) trapsize 259
+\i (01:22:36) zoom out 1 
+\i (01:22:36) setwindow pcb
+\i (01:22:36) zoom out 0.6114 0.5026
+\i (01:22:36) trapsize 259
+\i (01:22:36) zoom in 1 
+\i (01:22:36) setwindow pcb
+\i (01:22:36) zoom in -0.0777 -0.1606
+\i (01:22:36) trapsize 130
+\i (01:22:36) zoom in 1 
+\i (01:22:36) setwindow pcb
+\i (01:22:36) zoom in -0.5389 -0.1606
+\i (01:22:36) trapsize 65
+\i (01:22:37) zoom out 1 
+\i (01:22:37) setwindow pcb
+\i (01:22:37) zoom out -0.3212 -0.0984
+\i (01:22:37) trapsize 130
+\i (01:22:40) show element 
+\i (01:23:02) setwindow text
+\i (01:23:02) close 
+\i (01:23:03) setwindow pcb
+\i (01:23:03) save 
+\t (01:23:03) Symbol 'shape_ob_1_27x0_63s.ssm' created.
+\i (01:23:03) generaledit 
+\i (01:23:04) save 
+\i (01:23:05) fillin yes 
+\t (01:23:05) Symbol 'shape_ob_1_27x0_63s.ssm' created.
+\i (01:23:05) generaledit 
+\i (01:23:06) pick grid 0.9586 0.2436
+\t (01:23:06) last pick:  0.9652 0.2540
+\i (01:23:32) pick grid 0.9715 0.4794
+\t (01:23:32) last pick:  0.9652 0.4826
+\i (01:24:05) save 
+\i (01:24:07) fillin yes 
+\t (01:24:07) Symbol 'shape_ob_1_27x0_63s.ssm' created.
+\i (01:24:07) generaledit 
+\i (01:24:10) save_as 
+\i (01:24:15) fillin "shape_ob_1_27X0_63.dra"
+\t (01:24:15) Symbol 'shape_ob_1_27x0_63.ssm' created.
+\i (01:24:15) generaledit 
+\i (01:25:17) pick grid 0.7902 0.3965
+\t (01:25:17) last pick:  0.7874 0.4064
+\i (01:25:20) open 
+\i (01:25:26) fillin "D:\CandenceProject\PACKAGE_LIB\SOP-8-CH340N.dra"
+\i (01:25:26) cd "D:\CandenceProject\PACKAGE_LIB"
+\t (01:25:26) Opening existing design...
+\t (01:25:26) Grids are drawn 0.1016, 0.1016 apart for enhanced viewability.
+\i (01:25:26) trapsize 691
+\t (01:25:26)     Journal end - Tue Apr 29 10:30:42 2025
